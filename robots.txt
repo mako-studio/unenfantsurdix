@@ -1,3 +1,5 @@
 Sitemap: https://unenfantsurdix.com/sitemap.xml
 User-agent: *
 Allow: /
+# Liens techniques Cloudflare (adresses mail masquées) : rien à indexer
+Disallow: /cdn-cgi/
