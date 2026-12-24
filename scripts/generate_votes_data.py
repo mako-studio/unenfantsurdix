@@ -38,7 +38,10 @@ SCRUTINS = ["VTANR5L17V657","VTANR5L17V805","VTANR5L17V1018","VTANR5L17V1196",
             "VTANR5L17V8429","VTANR5L17V8430","VTANR5L17V8551","VTANR5L17V8705",
             # 9241 ajouté le 2026-11-05 (parcours de soins des victimes de violences sexuelles),
             # injecté ce jour-là via ajouter_scrutin_an_html.py faute d'archive open data à jour
-            "VTANR5L17V9241"]
+            "VTANR5L17V9241",
+            # 10382 ajouté le 2026-12-24 (lecture des conclusions de la CMP, protection des enfants),
+            # injecté depuis la page officielle faute d'archive open data accessible
+            "VTANR5L17V10382"]
 
 COULEURS = {  # couleurs officielles conservées de la V1 (clés = abréviations officielles)
     "EPR":"#7B4591","SOC":"#C4547D","RN":"#313567","DR":"#4A7AB5","UDR":"#3367A7",
